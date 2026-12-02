@@ -251,3 +251,26 @@ This project focuses on cleaning and analyzing the Automobile Dataset using Pyth
 
 ## Conclusion
 This project helps to understand data cleaning, preprocessing, and analysis using Python. The final cleaned dataset is ready for further analysis.
+
+# Week 12 – Automobile Data Analysis
+
+This project analyzes automobile data using Python, Pandas, Matplotlib, and Seaborn. It includes scatter plots, box plots, bar charts, and a correlation heatmap to study vehicle price, horsepower, engine size, fuel efficiency, and body style. It also compares automobile manufacturers based on average price, performance, and mileage to understand competitive market positioning.
+## Tools Used
+- Python
+- Pandas
+- NumPy
+- Matplotlib
+- Seaborn
+
+## Visualizations
+- Horsepower vs Price
+- Engine Size vs City MPG
+- Price Distribution by Body Style
+- Correlation Heatmap
+- Average Price by Brand
+- Performance vs Fuel Efficiency
+
+## Conclusion
+This project helps analyze automobile specifications, compare manufacturers, understand pricing trends, and support competitive market positioning.
+
+
