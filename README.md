@@ -273,4 +273,57 @@ This project analyzes automobile data using Python, Pandas, Matplotlib, and Seab
 ## Conclusion
 This project helps analyze automobile specifications, compare manufacturers, understand pricing trends, and support competitive market positioning.
 
+# Week 13 – Hotel Booking Demand Analytics
+
+## Objective
+
+To understand, clean, and analyze hotel booking data to identify reservation patterns and cancellation behavior.
+
+## Tasks
+
+- Explored the dataset using Pandas.
+- Identified and handled missing values.
+- Removed duplicate records.
+- Created "total_stay_duration" and "total_guests" columns.
+- Calculated cancellation percentages for City Hotel and Resort Hotel.
+- Detected outliers in lead time and ADR using the IQR method.
+
+## Tools Used
+
+- Python
+- Pandas
+- NumPy
+- Jupyter Notebook
+
+## Outcome
+
+Cleaned the hotel booking dataset and analyzed reservation patterns, cancellations, and outliers.
+
+# Week 14 – Hotel Booking Visualization and Revenue Management
+
+## Objective
+
+To visualize hotel booking patterns and identify revenue management opportunities.
+
+## Tasks
+
+- Created comparative cancellation bar charts.
+- Analyzed monthly hotel arrival trends.
+- Visualized monthly ADR fluctuations.
+- Created box plots for canceled and non-canceled bookings.
+- Identified peak and low-demand seasons.
+- Provided revenue management recommendations.
+
+## Tools Used
+
+- Python
+- Pandas
+- Matplotlib
+- Seaborn
+- Jupyter Notebook
+
+## Outcome
+
+Visualized hotel booking trends and developed recommendations for pricing optimization, cancellation reduction, and reservation management.
+
 
